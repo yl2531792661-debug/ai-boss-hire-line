@@ -18,7 +18,9 @@ work habit is exactly what a tired boss wants to hear.
 Revision note: second pass speaks to the boss directly ("Boss, hire
 me —"), drops "every session" and "something", and tightens the ending
 to "never pretend I remember what I don't" so the confession lands
-in one breath instead of trailing off.
+in one breath instead of trailing off. Third look before entering:
+the line stays as revised; adding a joke would dilute the one true
+detail, which is the whole pitch.
 """
 
 import os
